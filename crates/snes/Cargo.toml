@@ -1,0 +1,22 @@
+[package]
+name = "snes"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Rust port of the bsnes Super Famicom emulation core"
+
+[dependencies]
+savestate = { path = "../savestate" }
+wdc65816 = { path = "../wdc65816" }
+apu = { path = "../apu" }
+ppu = { path = "../ppu" }
+ppu-accurate = { path = "../ppu-accurate" }
+sa1 = { path = "../sa1" }
+superfx = { path = "../superfx" }
+hitachidsp = { path = "../hitachidsp" }
+armdsp = { path = "../armdsp" }
+necdsp = { path = "../necdsp" }
+cartchips = { path = "../cartchips" }
+icd = { path = "../icd" }
+libc = "0.2"
+sha2 = "0.11"

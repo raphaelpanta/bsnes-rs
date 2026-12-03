@@ -1,0 +1,40 @@
+settings
+  dither: 1
+  debandSteps: 1.5
+  debandRadius: 2
+
+input
+  filter: nearest
+  wrap: edge
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: dedither.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: deband.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 200%
+  height: 200%
+  fragment: mmpx.fs
+
+program
+  filter: nearest
+  wrap: edge
+  fragment: pixel.fs
+
+output
+  filter: nearest

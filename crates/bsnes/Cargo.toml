@@ -1,0 +1,35 @@
+[package]
+name = "bsnes"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "bsnes-rs: macOS (Apple Silicon) frontend for the Rust port of bsnes"
+
+[[bin]]
+name = "bsnes"
+path = "src/main.rs"
+
+[dependencies]
+snes = { path = "../snes" }
+savestate = { path = "../savestate" }
+egui = { version = "0.38", features = ["default_fonts"] }
+egui-winit = { version = "0.38", default-features = false, features = ["clipboard", "links", "accesskit"] }
+winit = { version = "0.30", default-features = false, features = ["rwh_06"] }
+raw-window-handle = "0.6"
+objc2 = "0.6"
+objc2-foundation = "0.3"
+objc2-metal = "0.3"
+objc2-quartz-core = { version = "0.3", features = ["objc2-metal", "objc2-core-foundation", "objc2-core-graphics"] }
+objc2-core-graphics = { version = "0.3", default-features = false, features = ["std", "CGColorSpace"] }
+objc2-core-foundation = "0.3"
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSApplication", "NSResponder", "NSWindow"] }
+filters = { path = "../filters" }
+shaders = { path = "../shaders" }
+libc = "0.2"
+rfd = "0.18"
+png = "0.18"
+zip = { version = "9", default-features = false, features = ["deflate"] }
+sevenz-rust2 = "0.27"
+
+[dev-dependencies]
+egui_kittest = "0.38"

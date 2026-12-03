@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = ["crates/savestate", "crates/savestate-derive", "crates/wdc65816", "crates/apu", "crates/ppu", "crates/ppu-accurate", "crates/sa1", "crates/superfx", "crates/necdsp", "crates/hitachidsp", "crates/armdsp", "crates/cartchips", "crates/gb", "crates/icd", "crates/snes", "crates/workers", "crates/filters", "crates/shaders", "crates/bsnes"]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+
+[profile.dev]
+opt-level = 2
+
+[profile.test]
+opt-level = 2

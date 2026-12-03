@@ -1,0 +1,70 @@
+settings
+  shadowMask: 0.0
+  maskstr: 0.3
+  mcut: 1.10
+  slotmask: 0.6
+  slotmask1: 0.6
+  slotwidth: 0.0
+  slotms: 1.0
+  glow: 0.08
+  bloom: 0.0
+  halation: 0.0
+  brightboost: 1.40
+  brightboost1: 1.10
+  scanline1: 6.0
+  scanline2: 8.0
+  warpX: 0.0
+  warpY: 0.0
+  maskScale: 0.0
+  hdr: 1.0
+
+input
+  filter: nearest
+
+program
+  filter: linear
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: linearize.fs
+
+program
+  filter: linear
+  format: rgba16f
+  width: 800 px
+  height: 100%
+  fragment: gaussian-h.fs
+
+program
+  filter: linear
+  format: rgba16f
+  width: 800 px
+  height: 600 px
+  fragment: gaussian-v.fs
+
+program
+  filter: linear
+  format: rgba16f
+  width: 800 px
+  height: 600 px
+  fragment: bloom-h.fs
+
+program
+  filter: linear
+  format: rgba16f
+  width: 800 px
+  height: 600 px
+  fragment: bloom-v.fs
+
+program
+  filter: linear
+  format: rgba16f
+  fragment: crt-guest.fs
+
+program
+  filter: linear
+  format: rgba16f
+  fragment: deconvergence.fs
+
+output
+  filter: nearest

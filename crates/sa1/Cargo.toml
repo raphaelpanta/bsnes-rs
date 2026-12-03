@@ -1,0 +1,12 @@
+[package]
+name = "sa1"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+savestate = { path = "../savestate" }
+wdc65816 = { path = "../wdc65816" }
+
+[dev-dependencies]
+serde_json = "1"

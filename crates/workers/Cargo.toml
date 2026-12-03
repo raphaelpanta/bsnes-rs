@@ -1,0 +1,8 @@
+[package]
+name = "workers"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Persistent parked worker pool for bsnes' parallel rendering (PPU lines, software filters)"
+
+[dependencies]

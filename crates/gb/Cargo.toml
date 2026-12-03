@@ -1,0 +1,11 @@
+[package]
+name = "gb"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Rust port of the SameBoy Game Boy core (as embedded in bsnes for the Super Game Boy)"
+
+[dependencies]
+
+[dev-dependencies]
+serde_json = "1"

@@ -1,0 +1,9 @@
+[package]
+name = "filters"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Port of bsnes software video filters (bsnes/filter)"
+
+[dependencies]
+workers = { path = "../workers" }

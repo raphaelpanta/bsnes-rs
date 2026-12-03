@@ -1,0 +1,15 @@
+[package]
+name = "shaders"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Port of ruby's video shader pipeline (bsnes .shader packages) to Metal: GLSL -> SPIR-V -> MSL"
+build = "build.rs"
+
+[dependencies]
+png = "0.18"
+glslang = "0.9"
+spirv-cross2 = { version = "0.7", default-features = false, features = ["msl"] }
+objc2 = "0.6"
+objc2-foundation = "0.3"
+objc2-metal = "0.3"

@@ -1,0 +1,194 @@
+settings
+  dither: 1
+  debandSteps: 2.5
+  debandRadius: 3
+  smoothing: 1.0
+  textures: 1.0
+  sharpness: 0.3
+  vibrance: 0.0
+  contrast: 0.0
+  bloom: 0.0
+  bloomThreshold: 0.6
+  tilt: 0.0
+
+input
+  filter: nearest
+  wrap: edge
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: dedither.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: deband.fs
+
+program
+  filter: nearest
+  format: rgba16f
+  width: 100%
+  height: 100%
+  vertex: scalefx-pass0.vs
+  fragment: scalefx-pass0.fs
+
+program
+  filter: nearest
+  format: rgba16f
+  width: 100%
+  height: 100%
+  vertex: scalefx-pass1.vs
+  fragment: scalefx-pass1.fs
+
+program
+  filter: nearest
+  width: 100%
+  height: 100%
+  vertex: scalefx-pass2.vs
+  fragment: scalefx-pass2.fs
+
+program
+  filter: nearest
+  width: 100%
+  height: 100%
+  vertex: scalefx-pass3.vs
+  fragment: scalefx-pass3.fs
+
+program
+  filter: nearest
+  wrap: edge
+  width: 300%
+  height: 300%
+  vertex: scalefx-pass4.vs
+  fragment: scalefx-pass4.fs
+
+program
+  filter: nearest
+  format: rgba16f
+  width: 100%
+  height: 100%
+  vertex: scalefx-pass0.vs
+  fragment: scalefx-pass0.fs
+
+program
+  filter: nearest
+  format: rgba16f
+  width: 100%
+  height: 100%
+  vertex: scalefx-pass1.vs
+  fragment: scalefx-pass1.fs
+
+program
+  filter: nearest
+  width: 100%
+  height: 100%
+  vertex: scalefx-pass2.vs
+  fragment: scalefx-pass2.fs
+
+program
+  filter: nearest
+  width: 100%
+  height: 100%
+  vertex: scalefx-pass3.vs
+  fragment: scalefx-pass3.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 33.334%
+  height: 33.334%
+  fragment: relay.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: texture.fs
+
+program
+  filter: nearest
+  wrap: edge
+  width: 200%
+  height: 200%
+
+program
+  filter: nearest
+  wrap: edge
+  width: 100%
+  height: 100%
+  fragment: sxbr-pass0.fs
+
+program
+  filter: nearest
+  wrap: edge
+  width: 100%
+  height: 100%
+  fragment: sxbr-pass1.fs
+
+program
+  filter: nearest
+  wrap: edge
+  width: 100%
+  height: 100%
+  fragment: sxbr-pass2.fs
+
+program
+  filter: linear
+  wrap: edge
+  width: 100%
+  height: 100%
+  fragment: detail.fs
+
+program
+  filter: linear
+  wrap: edge
+  format: rgba16f
+  width: 12.5%
+  height: 12.5%
+  fragment: downsample.fs
+
+program
+  filter: linear
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: blur-h.fs
+
+program
+  filter: linear
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: blur-v.fs
+
+program
+  filter: nearest
+  wrap: edge
+  fragment: scalefx-aa.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  fragment: combine.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  fragment: rcas.fs
+
+output
+  filter: nearest

@@ -1,0 +1,115 @@
+settings
+  dither: 1
+  debandSteps: 2.0
+  debandRadius: 3
+  smoothing: 1.0
+  sharpness: 0.25
+  vibrance: 0.15
+  contrast: 0.0
+  bloom: 0.0
+  bloomThreshold: 0.6
+  tilt: 0.0
+
+input
+  filter: nearest
+  wrap: edge
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: dedither.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: deband.fs
+
+program
+  filter: nearest
+  wrap: edge
+  width: 100%
+  height: 100%
+  fragment: graph.fs
+
+program
+  filter: nearest
+  wrap: edge
+  width: 100%
+  height: 100%
+  fragment: crossings.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 600%
+  height: 100%
+  fragment: knots.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: smooth.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: smooth.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: curves.fs
+
+program
+  filter: linear
+  wrap: edge
+  format: rgba16f
+  width: 4.1667%
+  height: 25%
+  fragment: quarter.fs
+
+program
+  filter: linear
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: blur-h.fs
+
+program
+  filter: linear
+  wrap: edge
+  format: rgba16f
+  width: 100%
+  height: 100%
+  fragment: blur-v.fs
+
+program
+  filter: nearest
+  wrap: edge
+  format: rgba16f
+  fragment: vector.fs
+
+program
+  filter: nearest
+  wrap: edge
+  fragment: rcas.fs
+
+output
+  filter: nearest

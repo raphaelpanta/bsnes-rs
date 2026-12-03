@@ -1,0 +1,14 @@
+[package]
+name = "savestate-derive"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "#[derive(Serializable)] for the savestate crate"
+
+[lib]
+proc-macro = true
+
+[dependencies]
+syn = { version = "2", features = ["full"] }
+quote = "1"
+proc-macro2 = "1"
